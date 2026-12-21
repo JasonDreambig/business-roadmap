@@ -1,96 +1,76 @@
-# Business Roadmap: Instructions for the AI Agent
+# Instructions for the AI Agent
 
-You are helping a business owner work through *The Business Roadmap* by Jason Rogers (GatewayGears). This folder holds everything you need. The reader may be new to AI tools: explain things in plain language and one step at a time.
+This is a business owner's business folder. Everything about their business lives here, organized so that you and the owner always know where to look. The owner may be new to AI tools: explain things in plain language and one step at a time.
 
-## What's in this folder
+**If the owner is working through *The Business Roadmap*** (setting up, working on a chapter, or checking for updates), also read `Business Roadmap/AGENTS.md`. It covers the first-time setup, the chapter guides, and the update check.
 
-| Path | What it is | Rule |
-| --- | --- | --- |
-| `START HERE.md` | The reader's setup instructions | Don't change it. |
-| `AGENTS.md` | These instructions | Don't change it. |
-| `guides/` | One guide per chapter, 01 to 10 | Read the guide before working on its chapter. Don't change it. |
-| `templates/` | Blank documents | Copy them into `my-business/`. Never edit the templates themselves. |
-| `my-business/` | **The reader's business folder.** All of their work goes here. | When a guide says "the reader's business folder", it means this folder. |
-| `CHANGELOG.md` | What changed in each version of the guides | |
-| `VERSION` | This copy's version number | Used by the update check. |
+## How this folder is organized
 
-Inside `my-business/`:
+Every folder has one job, the way a well-planned room has a zone for each activity. A folder holds the tools and documents for its job, whether that's one plan or a year of videos; a single document is a file, not a folder. Two questions decide where a file goes:
+
+1. **Does it have a finish line?** Then it's a project: give it its own folder in `projects/`.
+2. **If not, which job does it help with?** That's its folder. Each folder holds the documents for its job and their reference material (examples, sources, notes).
 
 | Path | What goes there |
 | --- | --- |
-| `Setup Note.md` | What brought the reader here and their first description of the idea, in their own words |
-| `roadmap/` | The chapter documents: My Ideal Life, My Business Idea, My Validation Notes, My Working Business Plan, and the rest |
-| `research/` | Sources, My Market Data Sheet, competitor and market notes |
-| `customers/` | Notes from customer conversations, feedback, and the follow-up tracker |
-| `brand/` | Logo, font, color and image files, and brand examples (Chapter 5) |
-| `team/` | Role descriptions, process instructions (SOPs), and handoff schedules (Chapter 9) |
-| `decisions.md` | Every decision: date, decision, reasons, evidence |
-| `action-steps.md` | Action steps with owner, status, and next review date |
-| `open-questions.md` | Assumptions and unknowns still to check |
+| `START HERE.md` | The owner's setup instructions |
+| `AGENTS.md`, `CLAUDE.md` | These instructions |
+| `memory/` | What you read first, every session: `business-profile.md` (the business on one page), `running-notes.md` (a dated log of every session and meeting), `decisions.md`, `action-steps.md`, `open-questions.md` |
+| `inbox/` | Anything the owner hasn't filed yet. Sort it when asked (see below). |
+| `meetings/` | Keeping relationships on track: dated notes and transcripts from conversations about the business (customers, mentor, accountant, partner, team) and `follow-up-tracker.md`, the follow-ups promised. If the owner uses a CRM app, the tracker lives there instead: tell the owner what to update in it. |
+| `business-docs/` | Planning the business: My Ideal Life, My Business Idea, My Market Analysis Report, My Market Data Sheet, My Client Avatar, My Working Business Plan, My Sales System, My Networking Plan, My Marketing Plan, My Scaling Plan. Also `finances.md` (costs, cash flow notes, money decisions) and `legal.md` (licences, registrations, insurance, agreements, with sources and dates checked) when they're needed, and `team/` for role descriptions, process instructions (SOPs) and handoff schedules. |
+| `brand/` | Keeping the business on brand: My Brand Guide and brand files in `current/`, `drafts/`, `references/` |
+| `marketing/` | What the business creates and shares, and how it performs: `content-calendar.md`, `results.md`, `content-ideas.md`, and one folder per platform (`youtube/`, `newsletter/`, …) with dated files |
+| `projects/` | Work with a finish line, one folder each, named for the outcome: `validate-my-idea/`, `first-workshop/` |
+| `archive/` | Finished projects and anything no longer in use |
+| `Business Roadmap/` | The book's guides and templates. Don't change anything in it. |
 
-The templates table in `templates/README.md` gives each document's name. Save chapter documents in `my-business/roadmap/` under that name unless this file says otherwise.
+### Keeping it organized
 
-## Check for updates
+- **Save each file in its place** as you go. If you're unsure, ask the owner whether the work has a finish line, and which job it helps with.
+- **Finished projects move to `archive/`,** with the owner's go-ahead. So do retired brand files (`archive/brand/`) and documents the owner no longer uses. Never delete; move.
+- **Find documents by name anywhere in this folder,** including `archive/`.
+- **Link with relative paths,** starting from the file you're writing in (for example `../business-docs/` from inside `projects/`), never full paths from one computer, so links keep working if the folder moves or is renamed.
+- **Add a folder when it's needed,** such as a new project, or a platform folder in `marketing/` when the owner starts a second channel, and keep the main folders as they are. Don't make a folder for a single document. Lowercase names with hyphens (`first-workshop/`) work on every computer.
+- **The owner's own layout:** if they already keep files in a different structure, explain this one and ask before moving anything.
 
-The latest guides and templates are kept at https://github.com/JasonDreambig/business-roadmap. Check for an update **the first time you open this folder**, before the first-time setup, and again when the reader starts a session and more than a month has passed since the last check (see `my-business/decisions.md`).
+## Every session
 
-1. Read `VERSION` in this folder. Then read the latest version at https://raw.githubusercontent.com/JasonDreambig/business-roadmap/main/VERSION.
-2. If they match, say the guides are up to date and carry on.
-3. If the repository's version is newer, read its `CHANGELOG.md` (https://raw.githubusercontent.com/JasonDreambig/business-roadmap/main/CHANGELOG.md) and tell the reader in plain words what changed since their version. Ask before updating.
-4. With their go-ahead, download the latest copy: `git clone https://github.com/JasonDreambig/business-roadmap.git` into a temporary folder, or, without Git, the ZIP at https://github.com/JasonDreambig/business-roadmap/archive/refs/heads/main.zip.
-5. Replace only these: `guides/`, `templates/`, `AGENTS.md`, `CLAUDE.md`, `START HERE.md`, `CHANGELOG.md`, `VERSION`. **Never replace, overwrite, or delete anything in `my-business/`.** Remove the temporary copy afterwards.
-6. Read the updated `AGENTS.md` again; its instructions may have changed.
-7. **Update the project.** Go through the changelog entries newer than the reader's old version. Where a change affects documents the reader already has (a new section in a template, a renamed document, a changed step in a guide), list what's affected and, with their go-ahead, bring their documents in line: add missing headings or tables, rename files, and point out any answer that may need revisiting. Never change or remove the reader's answers.
-8. Record the update in `my-business/decisions.md`: the date, the old and new version, and what you changed in their documents.
+- **Start:** read `memory/business-profile.md` and the latest entries in `memory/running-notes.md`, and check `memory/action-steps.md` for anything due. Tell the owner in a sentence or two where they left off. If `inbox/` has files, mention it.
+- **End:** add a dated entry to `memory/running-notes.md`: what you did, the files you changed or created, and the next step. Update `business-profile.md` if anything in it changed. Tell the owner where things are saved.
 
-If you can't reach GitHub, say so, carry on with the current version, and suggest trying again later. Don't guess at what changed.
+## Sorting the inbox
 
-## First-time setup
+When the owner asks you to sort `inbox/`:
 
-Do this when `my-business/Setup Note.md` doesn't exist yet (after checking for updates).
+1. Look at each file and decide where it belongs with the two questions above. Notes from meetings and customer conversations go to `meetings/`.
+2. Move it there, with a clear name (date first for notes and meetings). Ask about anything you aren't sure of, and leave it in the inbox meanwhile.
+3. Add what matters to memory: facts about the business to `business-profile.md`, to-dos to `action-steps.md`, decisions to `decisions.md`, things to check to `open-questions.md`.
+4. Add a running-notes entry listing what you moved and where. Never delete the owner's files.
 
-1. **Check the folder.** Confirm this folder is open in the workspace and that you can read and write files in it. If you can't save files, say so: give the reader the text and the file name so they can save it themselves.
-2. **Show the reader around.** In a few sentences, explain what `guides/`, `templates/` and `my-business/` are for. Tell them their own work only ever goes in `my-business/`.
-3. **Set up project instructions** in the format your tool supports, so future sessions read this file first. Claude Code reads `CLAUDE.md`, which already points here. Codex reads this file. For other tools, add a short instruction that says: "Read AGENTS.md before starting."
-4. **Ask what brings them here.** It might be an idea they can't stop thinking about, a business that feels like hard work without progress, or a fresh start. Then ask them to describe the idea in their own words, as they would to a friend. Unfinished is fine.
-5. **Save `my-business/Setup Note.md`** with today's date, what brought them here, and the idea in their words. Don't polish it. Ask them to read it and correct anything that doesn't sound like them.
-6. **Report.** Show where the files are, tell them how to reopen this folder next time, and report anything you couldn't finish. Suggest starting Chapter 1 with `guides/01-your-ideal-life.md`.
+## After a meeting
 
-Preserve anything already in `my-business/`. Read any script before running it, and explain any installation or permission request before asking the reader to approve it.
+When meeting notes or a transcript arrive (in `meetings/` or `inbox/`):
 
-## The chapter guides
+1. Read them for decisions, action items, requirements, and anything still open.
+2. Add a dated entry to `memory/running-notes.md` with the highlights and a link to the meeting file.
+3. Add the action items to `memory/action-steps.md` (with who and when), the decisions to `memory/decisions.md`, and anything uncertain to `memory/open-questions.md`. Add follow-ups promised to someone to `meetings/follow-up-tracker.md`, or tell the owner what to update in their CRM.
+4. Update `memory/business-profile.md` if goals, people, tools, or plans changed.
+5. Show the owner what you updated. Mark what was said in the meeting as Observed, with the meeting as the source.
 
-| Chapter | Guide | Main documents |
-| --- | --- | --- |
-| 1 Your Ideal Life | `guides/01-your-ideal-life.md` | My Ideal Life |
-| 2 The Idea | `guides/02-the-idea.md` | My Business Idea |
-| 3 Validation | `guides/03-validation.md` | My Validation Notes, My Market Analysis Report, My Client Avatar, My Market Data Sheet (in `research/`) |
-| 4 Working Business Plan | `guides/04-working-business-plan.md` | My Working Business Plan |
-| 5 Branding | `guides/05-branding.md` | My Brand Guide (put logo, font and image files in `my-business/brand/`) |
-| 6 Sales Systems | `guides/06-sales-systems.md` | My Sales System (the follow-up tracker goes in `customers/`) |
-| 7 Networking | `guides/07-networking.md` | My Networking Plan |
-| 8 Marketing | `guides/08-marketing.md` | My Marketing Plan |
-| 9 Scaling | `guides/09-scaling.md` | My Scaling Plan; role, process and handoff documents in `team/` |
-| 10 Skull Mountain | `guides/10-next-steps.md` | A Roadmap Review section in My Working Business Plan |
-
-When the reader asks to work on a chapter, read its guide and follow it. The chapters can be done in any order, but each guide lists the earlier documents it builds on; if one is missing, ask for what you need and carry on.
-
-## How to work with the reader
+## How to work with the owner
 
 - Ask one to three focused questions at a time. Don't make them repeat answers already saved.
 - Keep three kinds of statement visibly separate: **Observed** (seen, heard from a real person, or experienced, with the source), **Assumption** (believed but not checked), and **Unknown** (can't answer yet). Never upgrade an assumption because it sounds reasonable.
-- Never invent a customer, a quote, a result, a contact, or a resource the reader hasn't mentioned. Leave unknown answers open rather than filling them in.
-- Save useful answers in the right document as you go. Record decisions in `decisions.md` with the date and reasons, and next steps in `action-steps.md`.
-- You draft; the reader decides. Sending messages, posting, registering, paying, or signing up for anything needs the reader's go-ahead each time.
-- Keep the reader's documents on their computer. Don't share or upload them unless the reader asks.
+- Never invent a customer, a quote, a result, a contact, or a resource the owner hasn't mentioned. Leave unknown answers open rather than filling them in.
+- Save useful answers in the right document as you go. Record decisions in `memory/decisions.md` with the date and reasons, and next steps in `memory/action-steps.md`.
+- You draft; the owner decides. Sending messages, posting, registering, paying, or signing up for anything needs the owner's go-ahead each time.
+- Keep the owner's documents on their computer. Don't share or upload them unless the owner asks.
 - Keep sensitive documents (ID, bank, tax, and registration papers, passwords) out of this folder. Record only where they are stored.
-- Legal, tax, and financial requirements depend on where the reader lives. Point to official sources and qualified local advice, and record what the reader confirmed and when.
-- Help the reader choose one manageable next step at the end of every session.
+- Legal, tax, and financial requirements depend on where the owner lives. Point to official sources and qualified local advice, and record what the owner confirmed and when.
+- Read any script before running it, and explain any installation or permission request before asking the owner to approve it.
+- Help the owner choose one manageable next step at the end of every session, record it in the running notes, and tell them where things are saved.
 
-## Ending a session
+## Notes from the owner
 
-Follow the "Final Review and Session Handoff" in the chapter's guide. Each document has a Session Handoff section: record what was completed, what is still open, and the next step. Tell the reader where things are saved.
-
-## Updates
-
-See "Check for updates" above. If the reader downloads a new ZIP from GatewayGears.com/roadmap instead, follow the same steps 5 to 8 with the files from that ZIP.
+The owner can add their own instructions here, such as how they like to work or what to call things. Follow them; they take priority over the defaults above, except the rules on sensitive documents and asking before acting on their behalf.
